@@ -24,12 +24,7 @@ app.get('/', (req, res) => {
             </style>
         </head>
         <body>
-            <h1>Hello Node.js - Version 1</h1>
-            <h2>GitHub Actions CI/CD</h2>
-            <p>Framework: Express</p>
-            <p>Hosting: Render</p>
-            <p>Node.js: ${process.version}</p>
-            <p>Sinh vien: Danh Mui</p>
+            <h1>Hello Danh</h1>
         </body>
         </html>
     `);
